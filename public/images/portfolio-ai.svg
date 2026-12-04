@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bgAiP" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F101B"/>
+      <stop offset="100%" stop-color="#1E1633"/>
+    </linearGradient>
+    <radialGradient id="aiCyanG" cx="65%" cy="35%" r="45%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#0F101B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aiMagG" cx="28%" cy="75%" r="45%">
+      <stop offset="0%" stop-color="#D946EF" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#0F101B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bgAiP)"/>
+  <rect width="800" height="500" fill="url(#aiCyanG)"/>
+  <rect width="800" height="500" fill="url(#aiMagG)"/>
+  <!-- Glass AI Studio -->
+  <rect x="52" y="38" width="696" height="424" rx="20" fill="#171928" stroke="#22D3EE" stroke-opacity="0.4" stroke-width="1.5"/>
+  <!-- Left Prompt Flow -->
+  <rect x="82" y="68" width="256" height="364" rx="16" fill="#111320" stroke="#334155"/>
+  <rect x="104" y="96" width="114" height="14" rx="7" fill="#22D3EE"/>
+  <rect x="104" y="130" width="212" height="70" rx="12" fill="#1E2238" stroke="#A855F7" stroke-opacity="0.4"/>
+  <rect x="120" y="150" width="160" height="10" rx="5" fill="#F8FAFC"/>
+  <rect x="120" y="170" width="118" height="8" rx="4" fill="#C084FC"/>
+  <rect x="104" y="216" width="212" height="70" rx="12" fill="#1E2238" stroke="#22D3EE" stroke-opacity="0.4"/>
+  <rect x="120" y="236" width="172" height="10" rx="5" fill="#F8FAFC"/>
+  <rect x="120" y="256" width="108" height="8" rx="4" fill="#38BDF8"/>
+  <rect x="104" y="366" width="212" height="44" rx="22" fill="#F8FAFC"/>
+  <rect x="126" y="383" width="116" height="10" rx="5" fill="#1E293B"/>
+  <circle cx="294" cy="388" r="14" fill="#D946EF"/>
+  <!-- Right Knowledge Graph -->
+  <rect x="362" y="68" width="356" height="218" rx="16" fill="#12172A" stroke="#A855F7" stroke-opacity="0.4"/>
+  <path d="M432 178L540 116L648 178L540 240Z" stroke="#22D3EE" stroke-width="2.5" fill="#22D3EE" fill-opacity="0.1"/>
+  <path d="M432 178H648M540 116V240" stroke="#E879F9" stroke-opacity="0.55" stroke-width="2"/>
+  <circle cx="432" cy="178" r="13" fill="#22D3EE"/>
+  <circle cx="540" cy="116" r="13" fill="#F59E0B"/>
+  <circle cx="648" cy="178" r="13" fill="#E879F9"/>
+  <circle cx="540" cy="240" r="13" fill="#34D399"/>
+  <circle cx="540" cy="178" r="18" fill="#171928" stroke="#F59E0B" stroke-width="3.5"/>
+  <!-- Bottom Output Card -->
+  <rect x="362" y="304" width="356" height="128" rx="16" fill="#1E2238" stroke="#F59E0B" stroke-opacity="0.45"/>
+  <rect x="386" y="328" width="132" height="14" rx="7" fill="#F59E0B"/>
+  <rect x="386" y="358" width="296" height="10" rx="5" fill="#F8FAFC"/>
+  <rect x="386" y="378" width="254" height="10" rx="5" fill="#94A3B8"/>
+  <rect x="386" y="398" width="196" height="10" rx="5" fill="#38BDF8"/>
+</svg>

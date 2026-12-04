@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="bgApiC" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#132A24"/>
+      <stop offset="100%" stop-color="#1F3B34"/>
+    </linearGradient>
+    <radialGradient id="glowApiOrange" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#132A24" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgApiC)"/>
+  <rect width="800" height="600" fill="url(#glowApiOrange)"/>
+  <!-- Left Endpoint Card -->
+  <rect x="76" y="124" width="234" height="352" rx="22" fill="#0F201C" stroke="#34D399" stroke-opacity="0.45" stroke-width="2"/>
+  <rect x="104" y="158" width="90" height="24" rx="12" fill="#10B981"/>
+  <rect x="104" y="202" width="176" height="14" rx="6" fill="#ECFDF5"/>
+  <rect x="104" y="228" width="142" height="10" rx="5" fill="#6EE7B7" fill-opacity="0.55"/>
+  <rect x="104" y="268" width="176" height="72" rx="14" fill="#18362F" stroke="#38BDF8" stroke-opacity="0.35"/>
+  <circle cx="134" cy="304" r="14" fill="#38BDF8"/>
+  <rect x="160" y="294" width="96" height="10" rx="5" fill="#E0F2FE"/>
+  <rect x="160" y="312" width="66" height="8" rx="4" fill="#7DD3FC"/>
+  <rect x="104" y="362" width="176" height="72" rx="14" fill="#18362F" stroke="#F59E0B" stroke-opacity="0.35"/>
+  <circle cx="134" cy="398" r="14" fill="#F59E0B"/>
+  <rect x="160" y="388" width="88" height="10" rx="5" fill="#FEF3C7"/>
+  <!-- Right Endpoint Card -->
+  <rect x="490" y="124" width="234" height="352" rx="22" fill="#F7F1E7" stroke="#F97316" stroke-width="2"/>
+  <rect x="518" y="158" width="96" height="24" rx="12" fill="#F97316"/>
+  <rect x="518" y="202" width="176" height="14" rx="6" fill="#1E1D1A"/>
+  <rect x="518" y="228" width="136" height="10" rx="5" fill="#52493F" fill-opacity="0.5"/>
+  <rect x="518" y="268" width="176" height="72" rx="14" fill="#E6F4EF"/>
+  <circle cx="548" cy="304" r="14" fill="#059669"/>
+  <rect x="574" y="294" width="94" height="10" rx="5" fill="#064E3B"/>
+  <rect x="518" y="362" width="176" height="72" rx="14" fill="#FEF2EE"/>
+  <circle cx="548" cy="398" r="14" fill="#EA580C"/>
+  <rect x="574" y="388" width="84" height="10" rx="5" fill="#7C2D12"/>
+  <!-- Vibrant Connector Bridges -->
+  <path d="M310 220H490" stroke="#38BDF8" stroke-width="4" stroke-dasharray="10 6"/>
+  <path d="M310 300H490" stroke="#F97316" stroke-width="4.5"/>
+  <path d="M310 380H490" stroke="#34D399" stroke-width="4" stroke-dasharray="10 6"/>
+  <!-- Central API Hub -->
+  <circle cx="400" cy="300" r="52" fill="#F97316" stroke="#F7F1E7" stroke-width="5"/>
+  <path d="M380 300H420M400 280V320" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+</svg>

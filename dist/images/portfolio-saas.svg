@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bgSaas" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1324"/>
+      <stop offset="100%" stop-color="#172542"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bgSaas)"/>
+  <circle cx="660" cy="85" r="190" fill="#10B981" fill-opacity="0.16"/>
+  <circle cx="150" cy="430" r="180" fill="#38BDF8" fill-opacity="0.14"/>
+  <!-- Outer Slate Dashboard -->
+  <rect x="52" y="38" width="696" height="424" rx="18" fill="#111C33" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5"/>
+  <!-- Sidebar -->
+  <rect x="52" y="38" width="144" height="424" rx="18" fill="#0A1120"/>
+  <rect x="176" y="38" width="20" height="424" fill="#0A1120"/>
+  <rect x="78" y="72" width="88" height="16" rx="6" fill="#10B981"/>
+  <rect x="78" y="124" width="96" height="12" rx="5" fill="#38BDF8"/>
+  <rect x="78" y="158" width="80" height="10" rx="5" fill="#64748B"/>
+  <rect x="78" y="190" width="90" height="10" rx="5" fill="#64748B"/>
+  <rect x="78" y="222" width="70" height="10" rx="5" fill="#64748B"/>
+  <!-- Header -->
+  <rect x="224" y="66" width="180" height="18" rx="6" fill="#F1F5F9"/>
+  <rect x="614" y="62" width="104" height="28" rx="14" fill="#10B981"/>
+  <!-- 3 Colorful KPI Cards -->
+  <rect x="224" y="110" width="154" height="86" rx="14" fill="#1A2947" stroke="#38BDF8" stroke-opacity="0.35"/>
+  <rect x="242" y="128" width="54" height="8" rx="4" fill="#94A3B8"/>
+  <rect x="242" y="148" width="96" height="20" rx="6" fill="#38BDF8"/>
+  <rect x="242" y="176" width="44" height="8" rx="4" fill="#34D399"/>
+
+  <rect x="394" y="110" width="154" height="86" rx="14" fill="#1A2947" stroke="#10B981" stroke-opacity="0.35"/>
+  <rect x="412" y="128" width="60" height="8" rx="4" fill="#94A3B8"/>
+  <rect x="412" y="148" width="102" height="20" rx="6" fill="#10B981"/>
+  <rect x="412" y="176" width="52" height="8" rx="4" fill="#A7F3D0"/>
+
+  <rect x="564" y="110" width="154" height="86" rx="14" fill="#1A2947" stroke="#F59E0B" stroke-opacity="0.35"/>
+  <rect x="582" y="128" width="66" height="8" rx="4" fill="#94A3B8"/>
+  <rect x="582" y="148" width="90" height="20" rx="6" fill="#F59E0B"/>
+  <rect x="582" y="176" width="48" height="8" rx="4" fill="#FDE68A"/>
+
+  <!-- Analytics Chart Card -->
+  <rect x="224" y="216" width="494" height="220" rx="16" fill="#0F192E" stroke="#334155"/>
+  <rect x="250" y="346" width="30" height="62" rx="6" fill="#1E3A5F"/>
+  <rect x="298" y="314" width="30" height="94" rx="6" fill="#0EA5E9"/>
+  <rect x="346" y="294" width="30" height="114" rx="6" fill="#38BDF8"/>
+  <rect x="394" y="328" width="30" height="80" rx="6" fill="#1E3A5F"/>
+  <rect x="442" y="270" width="30" height="138" rx="6" fill="#10B981"/>
+  <rect x="490" y="250" width="30" height="158" rx="6" fill="#34D399"/>
+  <rect x="538" y="282" width="30" height="126" rx="6" fill="#0EA5E9"/>
+  <rect x="586" y="242" width="30" height="166" rx="6" fill="#10B981"/>
+  <rect x="634" y="264" width="30" height="144" rx="6" fill="#F59E0B"/>
+  <path d="M265 332L313 300L361 278L409 308L457 255L505 236L553 262L601 226L649 246" stroke="#FBBF24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

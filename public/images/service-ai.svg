@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="bgAiC" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#171426"/>
+      <stop offset="50%" stop-color="#231B38"/>
+      <stop offset="100%" stop-color="#19232E"/>
+    </linearGradient>
+    <radialGradient id="aiCyan" cx="35%" cy="40%" r="45%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#171426" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aiAmber" cx="70%" cy="65%" r="45%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#171426" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgAiC)"/>
+  <rect width="800" height="600" fill="url(#aiCyan)"/>
+  <rect width="800" height="600" fill="url(#aiAmber)"/>
+  <circle cx="400" cy="300" r="225" stroke="#22D3EE" stroke-opacity="0.22" stroke-width="1.5"/>
+  <circle cx="400" cy="300" r="160" stroke="#F59E0B" stroke-opacity="0.3" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <!-- Glowing Neural Pathways -->
+  <path d="M145 170L400 300L655 170" stroke="#22D3EE" stroke-width="2.5" stroke-opacity="0.7"/>
+  <path d="M145 430L400 300L655 430" stroke="#E879F9" stroke-width="2.5" stroke-opacity="0.7"/>
+  <path d="M400 85V515" stroke="#F59E0B" stroke-width="2.5" stroke-opacity="0.7"/>
+  <!-- Outer Colored Nodes -->
+  <circle cx="145" cy="170" r="22" fill="#083344" stroke="#22D3EE" stroke-width="3"/>
+  <circle cx="145" cy="170" r="8" fill="#22D3EE"/>
+  <circle cx="655" cy="170" r="22" fill="#3B0764" stroke="#E879F9" stroke-width="3"/>
+  <circle cx="655" cy="170" r="8" fill="#E879F9"/>
+  <circle cx="145" cy="430" r="22" fill="#3B0764" stroke="#A78BFA" stroke-width="3"/>
+  <circle cx="145" cy="430" r="8" fill="#A78BFA"/>
+  <circle cx="655" cy="430" r="22" fill="#451A03" stroke="#F59E0B" stroke-width="3"/>
+  <circle cx="655" cy="430" r="8" fill="#F59E0B"/>
+  <circle cx="400" cy="85" r="18" fill="#34D399"/>
+  <circle cx="400" cy="515" r="18" fill="#FB7185"/>
+  <!-- Central Multi-Facet Neural Core -->
+  <polygon points="400,175 510,238 510,362 400,425 290,362 290,238" fill="#1F1933" stroke="#22D3EE" stroke-width="2.5"/>
+  <polygon points="400,175 510,238 400,300" fill="#22D3EE" fill-opacity="0.28"/>
+  <polygon points="400,175 290,238 400,300" fill="#A78BFA" fill-opacity="0.32"/>
+  <polygon points="510,238 510,362 400,300" fill="#F59E0B" fill-opacity="0.3"/>
+  <polygon points="290,238 290,362 400,300" fill="#E879F9" fill-opacity="0.26"/>
+  <polygon points="400,245 452,300 400,355 348,300" fill="#F59E0B"/>
+  <circle cx="400" cy="300" r="18" fill="#FFFFFF"/>
+</svg>

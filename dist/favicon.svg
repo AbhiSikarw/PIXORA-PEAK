@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="goldFav" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E9CA9B"/>
+      <stop offset="50%" stop-color="#C59156"/>
+      <stop offset="100%" stop-color="#8E6334"/>
+    </linearGradient>
+    <linearGradient id="ivoryFav" x1="14" y1="16" x2="34" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBF7F0"/>
+      <stop offset="100%" stop-color="#DFD2BE"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#1B1916" stroke="url(#goldFav)" stroke-width="1.8"/>
+  <rect x="6.5" y="6.5" width="51" height="51" rx="12" stroke="#E9CA9B" stroke-opacity="0.14" stroke-width="0.9"/>
+  <path d="M13.5 47.5L32 15.5V27.5L21.5 47.5H13.5Z" fill="url(#ivoryFav)"/>
+  <path d="M32 15.5L50.5 47.5H42.2L32 27.5V15.5Z" fill="url(#goldFav)"/>
+  <path d="M25.5 47.5L32 36L38.5 47.5H34.2L32 43.2L29.8 47.5H25.5Z" fill="#E9CA9B" fill-opacity="0.45"/>
+  <rect x="26.5" y="34" width="4.2" height="4.2" rx="0.9" fill="url(#goldFav)"/>
+  <rect x="32.5" y="29" width="4.2" height="4.2" rx="0.9" fill="url(#ivoryFav)"/>
+  <rect x="32" y="8.4" width="5.2" height="5.2" rx="1" transform="rotate(45 32 8.4)" fill="url(#goldFav)"/>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bgEcom" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3E251E"/>
+      <stop offset="100%" stop-color="#6B3A2A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bgEcom)"/>
+  <!-- Storefront Browser -->
+  <rect x="52" y="36" width="696" height="428" rx="18" fill="#FAF6F0" stroke="#E07A5F" stroke-opacity="0.45" stroke-width="1.5"/>
+  <!-- Top Nav -->
+  <rect x="82" y="62" width="98" height="16" rx="5" fill="#2D5A4C"/>
+  <rect x="284" y="66" width="52" height="8" rx="4" fill="#7C6A5B"/>
+  <rect x="354" y="66" width="52" height="8" rx="4" fill="#7C6A5B"/>
+  <rect x="424" y="66" width="52" height="8" rx="4" fill="#7C6A5B"/>
+  <rect x="636" y="58" width="82" height="24" rx="12" fill="#C85A32"/>
+  <!-- Terracotta & Sage Hero Banner -->
+  <rect x="82" y="102" width="636" height="128" rx="16" fill="#2D5A4C"/>
+  <rect x="116" y="130" width="210" height="18" rx="5" fill="#FAF6F0"/>
+  <rect x="116" y="160" width="256" height="10" rx="5" fill="#A7F3D0" fill-opacity="0.7"/>
+  <rect x="116" y="184" width="110" height="24" rx="12" fill="#E07A5F"/>
+  <circle cx="608" cy="166" r="46" fill="#E07A5F" fill-opacity="0.9"/>
+  <rect x="584" y="142" width="48" height="48" rx="12" fill="#FAF6F0"/>
+  <!-- 3 Distinct Product Cards -->
+  <rect x="82" y="252" width="196" height="186" rx="14" fill="#FFFFFF" stroke="#E2D6C8"/>
+  <rect x="98" y="268" width="164" height="96" rx="10" fill="#FDE8E1"/>
+  <circle cx="180" cy="316" r="28" fill="#C85A32"/>
+  <rect x="98" y="380" width="114" height="11" rx="5" fill="#25231F"/>
+  <rect x="98" y="400" width="64" height="12" rx="6" fill="#C85A32"/>
+
+  <rect x="302" y="252" width="196" height="186" rx="14" fill="#FFFFFF" stroke="#E2D6C8"/>
+  <rect x="318" y="268" width="164" height="96" rx="10" fill="#E1EFEA"/>
+  <rect x="374" y="290" width="52" height="52" rx="12" fill="#2D5A4C"/>
+  <rect x="318" y="380" width="124" height="11" rx="5" fill="#25231F"/>
+  <rect x="318" y="400" width="68" height="12" rx="6" fill="#2D5A4C"/>
+
+  <rect x="522" y="252" width="196" height="186" rx="14" fill="#FFFFFF" stroke="#E2D6C8"/>
+  <rect x="538" y="268" width="164" height="96" rx="10" fill="#FEF3C7"/>
+  <polygon points="620,286 650,342 590,342" fill="#D97706"/>
+  <rect x="538" y="380" width="108" height="11" rx="5" fill="#25231F"/>
+  <rect x="538" y="400" width="62" height="12" rx="6" fill="#D97706"/>
+</svg>
